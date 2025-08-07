@@ -1,0 +1,5 @@
+{
+  "name": "Mentor de Escritura con IA",
+  "description": "Una aplicación que actúa como un mentor de escritura personal, guiando a los usuarios a través del proceso de creación de novelas con la ayuda de la IA de Gemini. Incluye gestión de usuarios y seguimiento del progreso.",
+  "requestFramePermissions": []
+}
